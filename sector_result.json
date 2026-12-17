@@ -1,51 +1,21 @@
 {
-  "generated_at": "2026-12-14T06:27:40.149742+08:00",
+  "generated_at": "2026-12-17T21:54:49.765172+08:00",
   "total_scanned": 79,
   "hits": [
     {
-      "code": "3703",
-      "name": "欣陸",
-      "sector": "光電設備",
-      "industry": "建材營造業",
-      "price": 22.149999618530273,
-      "grade": "observe",
-      "tech_score": 90,
-      "trend_score": 0,
-      "one_liner": "—",
-      "rsi": 69.7,
-      "vol_ratio": 1.11,
-      "from_low_pct": 16.2,
-      "inst_signal": "—"
-    },
-    {
-      "code": "6161",
-      "name": "捷波",
-      "sector": "印刷電路",
-      "industry": "電腦及週邊設備業",
-      "price": 50.599998474121094,
-      "grade": "observe",
-      "tech_score": 60,
-      "trend_score": 0,
-      "one_liner": "受益於 工業電子，位於供應鏈中游，特殊規格 PCB。",
-      "rsi": 72.8,
-      "vol_ratio": 2.58,
-      "from_low_pct": 33.4,
-      "inst_signal": "—"
-    },
-    {
-      "code": "3023",
-      "name": "信邦",
-      "sector": "印刷電路",
-      "industry": "電子零組件業",
-      "price": 296.5,
+      "code": "3596",
+      "name": "智易",
+      "sector": "網通設備",
+      "industry": "通信網路業",
+      "price": 153.0,
       "grade": "observe",
       "tech_score": 45,
       "trend_score": 0,
-      "one_liner": "受益於 AI 顯示器、工業機構件，位於供應鏈中游，顯示器支架與精密機構件。",
-      "rsi": 64.4,
-      "vol_ratio": 0.94,
-      "from_low_pct": 64.1,
-      "inst_signal": "—"
+      "one_liner": "受益於 WiFi 7、寬頻升級，位於供應鏈中游，WiFi 路由器 ODM。",
+      "rsi": 68.6,
+      "vol_ratio": 1.09,
+      "from_low_pct": 19.5,
+      "inst_signal": "買超"
     }
   ]
 }
