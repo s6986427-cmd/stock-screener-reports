@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T21:39:08.171782+08:00",
-  "total_scanned": 2264,
+  "generated_at": "2026-12-19T20:59:19.718313+08:00",
+  "total_scanned": 2263,
   "hits": [
     {
       "code": "2365",
       "price": 25.4,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 6.11,
+      "vol_ratio": 6.08,
       "rsi": 65.1,
       "reasons": [
         "今日大漲 10.0%",
@@ -17,24 +17,10 @@
       "industry": "電腦及週邊設備業"
     },
     {
-      "code": "2524",
-      "price": 32.0,
-      "daily_gain_pct": 10.0,
-      "vol_ratio": 3.28,
-      "rsi": 48.4,
-      "reasons": [
-        "今日大漲 10.0%",
-        "爆量 3.3x"
-      ],
-      "name": "京城",
-      "market": "上市",
-      "industry": "建材營造業"
-    },
-    {
       "code": "2464",
       "price": 198.5,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 3.12,
+      "vol_ratio": 3.05,
       "rsi": 68.8,
       "reasons": [
         "今日大漲 10.0%",
@@ -45,28 +31,28 @@
       "industry": "其他電子業"
     },
     {
-      "code": "6794",
-      "price": 79.3,
+      "code": "2524",
+      "price": 32.0,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 9.55,
-      "rsi": 69.6,
+      "vol_ratio": 3.23,
+      "rsi": 48.4,
       "reasons": [
         "今日大漲 10.0%",
-        "爆量 9.5x"
+        "爆量 3.2x"
       ],
-      "name": "向榮生技",
+      "name": "京城",
       "market": "上市",
-      "industry": "生技醫療業"
+      "industry": "建材營造業"
     },
     {
       "code": "4566",
       "price": 75.9,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 2.86,
+      "vol_ratio": 2.83,
       "rsi": 69.0,
       "reasons": [
         "今日大漲 10.0%",
-        "爆量 2.9x"
+        "爆量 2.8x"
       ],
       "name": "時碩工業",
       "market": "上市",
@@ -76,7 +62,7 @@
       "code": "6166",
       "price": 127.0,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 2.75,
+      "vol_ratio": 2.67,
       "rsi": 79.6,
       "reasons": [
         "今日大漲 10.0%",
@@ -90,7 +76,7 @@
       "code": "6215",
       "price": 90.4,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 5.15,
+      "vol_ratio": 5.09,
       "rsi": 68.6,
       "reasons": [
         "今日大漲 10.0%",
@@ -101,24 +87,10 @@
       "industry": "其他電子業"
     },
     {
-      "code": "3147",
-      "price": 396.5,
-      "daily_gain_pct": 10.0,
-      "vol_ratio": 3.66,
-      "rsi": 79.3,
-      "reasons": [
-        "今日大漲 10.0%",
-        "爆量 3.7x"
-      ],
-      "name": "大綜",
-      "market": "上櫃",
-      "industry": "資訊服務業"
-    },
-    {
       "code": "9906",
       "price": 29.7,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 7.47,
+      "vol_ratio": 7.45,
       "rsi": 50.0,
       "reasons": [
         "今日大漲 10.0%",
@@ -129,38 +101,52 @@
       "industry": "建材營造業"
     },
     {
+      "code": "6794",
+      "price": 79.3,
+      "daily_gain_pct": 10.0,
+      "vol_ratio": 9.47,
+      "rsi": 69.6,
+      "reasons": [
+        "今日大漲 10.0%",
+        "爆量 9.5x"
+      ],
+      "name": "向榮生技",
+      "market": "上市",
+      "industry": "生技醫療業"
+    },
+    {
+      "code": "3147",
+      "price": 396.5,
+      "daily_gain_pct": 10.0,
+      "vol_ratio": 3.6,
+      "rsi": 79.3,
+      "reasons": [
+        "今日大漲 10.0%",
+        "爆量 3.6x"
+      ],
+      "name": "大綜",
+      "market": "上櫃",
+      "industry": "資訊服務業"
+    },
+    {
       "code": "6535",
       "price": 75.9,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 3.08,
+      "vol_ratio": 3.0,
       "rsi": 61.9,
       "reasons": [
         "今日大漲 10.0%",
-        "爆量 3.1x"
+        "爆量 3.0x"
       ],
       "name": "順藥",
       "market": "上櫃",
       "industry": "生技醫療業"
     },
     {
-      "code": "4430",
-      "price": 25.3,
-      "daily_gain_pct": 10.0,
-      "vol_ratio": 21.68,
-      "rsi": 85.4,
-      "reasons": [
-        "今日大漲 10.0%",
-        "爆量 21.7x"
-      ],
-      "name": "耀億",
-      "market": "上櫃",
-      "industry": "其他業"
-    },
-    {
       "code": "8234",
       "price": 78.4,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 2.99,
+      "vol_ratio": 2.96,
       "rsi": 83.2,
       "reasons": [
         "今日大漲 10.0%",
@@ -174,7 +160,7 @@
       "code": "8076",
       "price": 19.25,
       "daily_gain_pct": 10.0,
-      "vol_ratio": 6.31,
+      "vol_ratio": 6.28,
       "rsi": 65.8,
       "reasons": [
         "今日大漲 10.0%",
@@ -185,38 +171,38 @@
       "industry": "電腦及週邊設備業"
     },
     {
-      "code": "4540",
-      "price": 63.1,
-      "daily_gain_pct": 9.9,
-      "vol_ratio": 5.32,
-      "rsi": 70.2,
+      "code": "4430",
+      "price": 25.3,
+      "daily_gain_pct": 10.0,
+      "vol_ratio": 21.3,
+      "rsi": 85.4,
       "reasons": [
-        "今日大漲 9.9%",
-        "爆量 5.3x"
+        "今日大漲 10.0%",
+        "爆量 21.3x"
       ],
-      "name": "全球傳動",
-      "market": "上市",
-      "industry": "電機機械"
+      "name": "耀億",
+      "market": "上櫃",
+      "industry": "其他業"
     },
     {
-      "code": "9921",
-      "price": 93.3,
+      "code": "4585",
+      "price": 256.0,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 6.88,
-      "rsi": 75.2,
+      "vol_ratio": 3.84,
+      "rsi": 65.6,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 6.9x"
+        "爆量 3.8x"
       ],
-      "name": "巨大",
+      "name": "達明",
       "market": "上市",
-      "industry": "運動休閒"
+      "industry": "其他電子業"
     },
     {
       "code": "4561",
       "price": 49.3,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 7.34,
+      "vol_ratio": 7.29,
       "rsi": 61.6,
       "reasons": [
         "今日大漲 9.9%",
@@ -230,7 +216,7 @@
       "code": "6907",
       "price": 117.0,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 7.18,
+      "vol_ratio": 7.2,
       "rsi": 60.1,
       "reasons": [
         "今日大漲 9.9%",
@@ -241,86 +227,86 @@
       "industry": "半導體業"
     },
     {
-      "code": "8374",
-      "price": 74.3,
+      "code": "9921",
+      "price": 93.3,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 4.16,
-      "rsi": 68.5,
+      "vol_ratio": 6.78,
+      "rsi": 75.2,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 4.2x"
+        "爆量 6.8x"
       ],
-      "name": "羅昇",
+      "name": "巨大",
       "market": "上市",
-      "industry": "電機機械"
+      "industry": "運動休閒"
     },
     {
       "code": "7848",
       "price": 233.0,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 4.53,
+      "vol_ratio": 4.55,
       "rsi": 55.0,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 4.5x"
+        "爆量 4.6x"
       ],
       "name": "騏億鑫",
       "market": "上櫃",
       "industry": "其他電子業"
     },
     {
-      "code": "2395",
-      "price": 776.0,
+      "code": "4540",
+      "price": 63.1,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 3.22,
-      "rsi": 74.9,
+      "vol_ratio": 5.27,
+      "rsi": 70.2,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 3.2x"
+        "爆量 5.3x"
       ],
-      "name": "研華",
+      "name": "全球傳動",
       "market": "上市",
-      "industry": "電腦及週邊設備業"
+      "industry": "電機機械"
     },
     {
-      "code": "4585",
-      "price": 256.0,
+      "code": "8374",
+      "price": 74.3,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 4.0,
-      "rsi": 65.6,
+      "vol_ratio": 4.11,
+      "rsi": 68.5,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 4.0x"
+        "爆量 4.1x"
       ],
-      "name": "達明",
+      "name": "羅昇",
       "market": "上市",
-      "industry": "其他電子業"
+      "industry": "電機機械"
     },
     {
       "code": "7820",
       "price": 79.7,
       "daily_gain_pct": 9.9,
-      "vol_ratio": 9.07,
+      "vol_ratio": 8.87,
       "rsi": 29.3,
       "reasons": [
         "今日大漲 9.9%",
-        "爆量 9.1x"
+        "爆量 8.9x"
       ],
       "name": "立盈",
       "market": "上櫃",
       "industry": "綠能環保"
     },
     {
-      "code": "6206",
-      "price": 129.0,
-      "daily_gain_pct": 9.8,
-      "vol_ratio": 5.96,
-      "rsi": 64.3,
+      "code": "2395",
+      "price": 776.0,
+      "daily_gain_pct": 9.9,
+      "vol_ratio": 3.12,
+      "rsi": 74.9,
       "reasons": [
-        "今日大漲 9.8%",
-        "爆量 6.0x"
+        "今日大漲 9.9%",
+        "爆量 3.1x"
       ],
-      "name": "飛捷",
+      "name": "研華",
       "market": "上市",
       "industry": "電腦及週邊設備業"
     },
@@ -328,13 +314,27 @@
       "code": "5258",
       "price": 56.9,
       "daily_gain_pct": 9.8,
-      "vol_ratio": 6.57,
+      "vol_ratio": 6.49,
       "rsi": 81.4,
       "reasons": [
         "今日大漲 9.8%",
-        "爆量 6.6x"
+        "爆量 6.5x"
       ],
       "name": "虹堡",
+      "market": "上市",
+      "industry": "電腦及週邊設備業"
+    },
+    {
+      "code": "6206",
+      "price": 129.0,
+      "daily_gain_pct": 9.8,
+      "vol_ratio": 5.87,
+      "rsi": 64.3,
+      "reasons": [
+        "今日大漲 9.8%",
+        "爆量 5.9x"
+      ],
+      "name": "飛捷",
       "market": "上市",
       "industry": "電腦及週邊設備業"
     },
@@ -342,35 +342,21 @@
       "code": "4571",
       "price": 201.0,
       "daily_gain_pct": 9.8,
-      "vol_ratio": 8.44,
+      "vol_ratio": 8.23,
       "rsi": 73.4,
       "reasons": [
         "今日大漲 9.8%",
-        "爆量 8.4x"
+        "爆量 8.2x"
       ],
       "name": "鈞興-KY",
       "market": "上市",
       "industry": "電機機械"
     },
     {
-      "code": "6732",
-      "price": 117.5,
-      "daily_gain_pct": 9.8,
-      "vol_ratio": 3.21,
-      "rsi": 55.8,
-      "reasons": [
-        "今日大漲 9.8%",
-        "爆量 3.2x"
-      ],
-      "name": "昇佳電子",
-      "market": "上櫃",
-      "industry": "半導體業"
-    },
-    {
       "code": "8050",
       "price": 64.9,
       "daily_gain_pct": 9.8,
-      "vol_ratio": 11.84,
+      "vol_ratio": 11.77,
       "rsi": 74.6,
       "reasons": [
         "今日大漲 9.8%",
@@ -381,42 +367,42 @@
       "industry": "電腦及週邊設備業"
     },
     {
+      "code": "6732",
+      "price": 117.5,
+      "daily_gain_pct": 9.8,
+      "vol_ratio": 3.11,
+      "rsi": 55.8,
+      "reasons": [
+        "今日大漲 9.8%",
+        "爆量 3.1x"
+      ],
+      "name": "昇佳電子",
+      "market": "上櫃",
+      "industry": "半導體業"
+    },
+    {
       "code": "3558",
       "price": 108.5,
       "daily_gain_pct": 9.8,
-      "vol_ratio": 4.12,
+      "vol_ratio": 4.0,
       "rsi": 64.4,
       "reasons": [
         "今日大漲 9.8%",
-        "爆量 4.1x"
+        "爆量 4.0x"
       ],
       "name": "神準",
       "market": "上櫃",
       "industry": "通信網路業"
     },
     {
-      "code": "4530",
-      "price": 22.15,
-      "daily_gain_pct": 9.7,
-      "vol_ratio": 6.38,
-      "rsi": 39.4,
-      "reasons": [
-        "今日大漲 9.7%",
-        "爆量 6.4x"
-      ],
-      "name": "天意能創",
-      "market": "上櫃",
-      "industry": "觀光餐旅"
-    },
-    {
       "code": "5403",
       "price": 101.0,
       "daily_gain_pct": 9.7,
-      "vol_ratio": 21.51,
+      "vol_ratio": 21.13,
       "rsi": 78.3,
       "reasons": [
         "今日大漲 9.7%",
-        "爆量 21.5x"
+        "爆量 21.1x"
       ],
       "name": "中菲",
       "market": "上櫃",
@@ -426,7 +412,7 @@
       "code": "5392",
       "price": 36.75,
       "daily_gain_pct": 9.7,
-      "vol_ratio": 6.31,
+      "vol_ratio": 6.28,
       "rsi": 71.5,
       "reasons": [
         "今日大漲 9.7%",
@@ -437,14 +423,28 @@
       "industry": "光電業"
     },
     {
+      "code": "4530",
+      "price": 22.15,
+      "daily_gain_pct": 9.7,
+      "vol_ratio": 6.37,
+      "rsi": 39.4,
+      "reasons": [
+        "今日大漲 9.7%",
+        "爆量 6.4x"
+      ],
+      "name": "天意能創",
+      "market": "上櫃",
+      "industry": "觀光餐旅"
+    },
+    {
       "code": "3607",
       "price": 11.4,
       "daily_gain_pct": 9.6,
-      "vol_ratio": 5.27,
+      "vol_ratio": 5.24,
       "rsi": 61.1,
       "reasons": [
         "今日大漲 9.6%",
-        "爆量 5.3x"
+        "爆量 5.2x"
       ],
       "name": "谷崧",
       "market": "上市",
@@ -454,11 +454,11 @@
       "code": "4577",
       "price": 106.0,
       "daily_gain_pct": 9.5,
-      "vol_ratio": 2.66,
+      "vol_ratio": 2.62,
       "rsi": 70.1,
       "reasons": [
         "今日大漲 9.5%",
-        "爆量 2.7x"
+        "爆量 2.6x"
       ],
       "name": "達航科技",
       "market": "上櫃",
@@ -468,7 +468,7 @@
       "code": "4510",
       "price": 42.35,
       "daily_gain_pct": 9.4,
-      "vol_ratio": 7.89,
+      "vol_ratio": 7.86,
       "rsi": 72.9,
       "reasons": [
         "今日大漲 9.4%",
@@ -482,11 +482,11 @@
       "code": "8996",
       "price": 1360.0,
       "daily_gain_pct": 9.2,
-      "vol_ratio": 2.88,
+      "vol_ratio": 2.82,
       "rsi": 67.0,
       "reasons": [
         "今日大漲 9.2%",
-        "爆量 2.9x"
+        "爆量 2.8x"
       ],
       "name": "高力",
       "market": "上市",
@@ -496,7 +496,7 @@
       "code": "5484",
       "price": 26.5,
       "daily_gain_pct": 9.1,
-      "vol_ratio": 3.1,
+      "vol_ratio": 3.06,
       "rsi": 54.2,
       "reasons": [
         "今日大漲 9.1%",
@@ -510,11 +510,11 @@
       "code": "2049",
       "price": 348.0,
       "daily_gain_pct": 8.6,
-      "vol_ratio": 3.89,
+      "vol_ratio": 3.8,
       "rsi": 63.4,
       "reasons": [
         "今日大漲 8.6%",
-        "爆量 3.9x"
+        "爆量 3.8x"
       ],
       "name": "上銀",
       "market": "上市",
@@ -524,35 +524,21 @@
       "code": "6414",
       "price": 341.5,
       "daily_gain_pct": 8.6,
-      "vol_ratio": 4.48,
+      "vol_ratio": 4.37,
       "rsi": 60.2,
       "reasons": [
         "今日大漲 8.6%",
-        "爆量 4.5x"
+        "爆量 4.4x"
       ],
       "name": "樺漢",
       "market": "上市",
       "industry": "電腦及週邊設備業"
     },
     {
-      "code": "3088",
-      "price": 117.5,
-      "daily_gain_pct": 8.3,
-      "vol_ratio": 4.09,
-      "rsi": 65.0,
-      "reasons": [
-        "今日大漲 8.3%",
-        "爆量 4.1x"
-      ],
-      "name": "艾訊",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業"
-    },
-    {
       "code": "7777",
       "price": 30.75,
       "daily_gain_pct": 8.3,
-      "vol_ratio": 5.03,
+      "vol_ratio": 5.01,
       "rsi": 72.4,
       "reasons": [
         "今日大漲 8.3%",
@@ -563,14 +549,28 @@
       "industry": "其他業"
     },
     {
+      "code": "3088",
+      "price": 117.5,
+      "daily_gain_pct": 8.3,
+      "vol_ratio": 4.03,
+      "rsi": 65.0,
+      "reasons": [
+        "今日大漲 8.3%",
+        "爆量 4.0x"
+      ],
+      "name": "艾訊",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業"
+    },
+    {
       "code": "6241",
       "price": 27.5,
       "daily_gain_pct": 8.3,
-      "vol_ratio": 2.87,
+      "vol_ratio": 2.82,
       "rsi": 94.8,
       "reasons": [
         "今日大漲 8.3%",
-        "爆量 2.9x"
+        "爆量 2.8x"
       ],
       "name": "鑫永洋",
       "market": "上櫃",
@@ -580,11 +580,11 @@
       "code": "2233",
       "price": 114.0,
       "daily_gain_pct": 8.1,
-      "vol_ratio": 4.86,
+      "vol_ratio": 4.81,
       "rsi": 64.6,
       "reasons": [
         "今日大漲 8.1%",
-        "爆量 4.9x"
+        "爆量 4.8x"
       ],
       "name": "宇隆",
       "market": "上市",
@@ -594,11 +594,11 @@
       "code": "6558",
       "price": 17.55,
       "daily_gain_pct": 7.7,
-      "vol_ratio": 3.36,
+      "vol_ratio": 3.35,
       "rsi": 52.2,
       "reasons": [
         "今日大漲 7.7%",
-        "爆量 3.4x"
+        "爆量 3.3x"
       ],
       "name": "興能高",
       "market": "上市",
@@ -608,11 +608,11 @@
       "code": "7750",
       "price": 1630.0,
       "daily_gain_pct": 7.6,
-      "vol_ratio": 5.86,
+      "vol_ratio": 5.71,
       "rsi": 67.3,
       "reasons": [
         "今日大漲 7.6%",
-        "爆量 5.9x"
+        "爆量 5.7x"
       ],
       "name": "新代",
       "market": "上市",
@@ -622,7 +622,7 @@
       "code": "3416",
       "price": 149.5,
       "daily_gain_pct": 7.2,
-      "vol_ratio": 3.63,
+      "vol_ratio": 3.56,
       "rsi": 67.1,
       "reasons": [
         "今日大漲 7.2%",
@@ -636,11 +636,11 @@
       "code": "4583",
       "price": 413.5,
       "daily_gain_pct": 6.8,
-      "vol_ratio": 6.4,
+      "vol_ratio": 6.3,
       "rsi": 58.6,
       "reasons": [
         "今日大漲 6.8%",
-        "爆量 6.4x"
+        "爆量 6.3x"
       ],
       "name": "台灣精銳",
       "market": "上市",
@@ -650,7 +650,7 @@
       "code": "6205",
       "price": 61.4,
       "daily_gain_pct": 6.8,
-      "vol_ratio": 3.32,
+      "vol_ratio": 3.28,
       "rsi": 66.8,
       "reasons": [
         "今日大漲 6.8%",
@@ -661,24 +661,10 @@
       "industry": "電子零組件業"
     },
     {
-      "code": "8114",
-      "price": 169.0,
-      "daily_gain_pct": 6.6,
-      "vol_ratio": 4.18,
-      "rsi": 70.9,
-      "reasons": [
-        "今日大漲 6.6%",
-        "爆量 4.2x"
-      ],
-      "name": "振樺電",
-      "market": "上市",
-      "industry": "電腦及週邊設備業"
-    },
-    {
       "code": "5474",
       "price": 146.0,
       "daily_gain_pct": 6.6,
-      "vol_ratio": 4.24,
+      "vol_ratio": 4.17,
       "rsi": 75.0,
       "reasons": [
         "今日大漲 6.6%",
@@ -689,10 +675,24 @@
       "industry": "電腦及週邊設備業"
     },
     {
+      "code": "8114",
+      "price": 169.0,
+      "daily_gain_pct": 6.6,
+      "vol_ratio": 4.07,
+      "rsi": 70.9,
+      "reasons": [
+        "今日大漲 6.6%",
+        "爆量 4.1x"
+      ],
+      "name": "振樺電",
+      "market": "上市",
+      "industry": "電腦及週邊設備業"
+    },
+    {
       "code": "8071",
       "price": 17.9,
       "daily_gain_pct": 6.5,
-      "vol_ratio": 7.35,
+      "vol_ratio": 7.33,
       "rsi": 70.1,
       "reasons": [
         "今日大漲 6.5%",
@@ -706,11 +706,11 @@
       "code": "5508",
       "price": 49.0,
       "daily_gain_pct": 6.4,
-      "vol_ratio": 8.38,
+      "vol_ratio": 8.29,
       "rsi": 65.8,
       "reasons": [
         "今日大漲 6.4%",
-        "爆量 8.4x"
+        "爆量 8.3x"
       ],
       "name": "永信建",
       "market": "上櫃",
@@ -720,7 +720,7 @@
       "code": "2482",
       "price": 14.25,
       "daily_gain_pct": 6.3,
-      "vol_ratio": 2.74,
+      "vol_ratio": 2.7,
       "rsi": 68.4,
       "reasons": [
         "今日大漲 6.3%",
@@ -734,7 +734,7 @@
       "code": "4744",
       "price": 31.95,
       "daily_gain_pct": 6.3,
-      "vol_ratio": 5.63,
+      "vol_ratio": 5.62,
       "rsi": 72.9,
       "reasons": [
         "今日大漲 6.3%",
@@ -745,24 +745,10 @@
       "industry": "生技醫療業"
     },
     {
-      "code": "3284",
-      "price": 14.75,
-      "daily_gain_pct": 6.1,
-      "vol_ratio": 2.51,
-      "rsi": 44.9,
-      "reasons": [
-        "今日大漲 6.1%",
-        "爆量 2.5x"
-      ],
-      "name": "太普高",
-      "market": "上櫃",
-      "industry": "其他業"
-    },
-    {
       "code": "3022",
       "price": 92.6,
       "daily_gain_pct": 6.1,
-      "vol_ratio": 4.65,
+      "vol_ratio": 4.6,
       "rsi": 79.2,
       "reasons": [
         "今日大漲 6.1%",
@@ -776,11 +762,11 @@
       "code": "2208",
       "price": 16.75,
       "daily_gain_pct": 6.0,
-      "vol_ratio": 4.16,
+      "vol_ratio": 4.15,
       "rsi": 59.7,
       "reasons": [
         "今日大漲 6.0%",
-        "爆量 4.2x"
+        "爆量 4.1x"
       ],
       "name": "台船",
       "market": "上市",
@@ -790,11 +776,11 @@
       "code": "9914",
       "price": 65.0,
       "daily_gain_pct": 6.0,
-      "vol_ratio": 2.56,
+      "vol_ratio": 2.53,
       "rsi": 71.7,
       "reasons": [
         "今日大漲 6.0%",
-        "爆量 2.6x"
+        "爆量 2.5x"
       ],
       "name": "美利達",
       "market": "上市",

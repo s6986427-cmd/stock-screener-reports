@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:32:08.217893+08:00",
+  "generated_at": "2026-12-19T20:53:32.810489+08:00",
   "total_scanned": 79,
   "hits": [
     {
@@ -8,14 +8,14 @@
       "sector": "利基型記憶體",
       "industry": "電子通路業",
       "price": 194.0,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 80,
       "trend_score": 0,
       "one_liner": "受益於 AI 半導體通路、記憶體通路，位於供應鏈下游，台灣最大半導體通路商。",
       "rsi": 63.3,
       "vol_ratio": 2.01,
       "from_low_pct": 46.7,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "3596",
@@ -23,14 +23,14 @@
       "sector": "網通設備",
       "industry": "通信網路業",
       "price": 157.0,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 70,
       "trend_score": 0,
       "one_liner": "受益於 WiFi 7、寬頻升級，位於供應鏈中游，WiFi 路由器 ODM。",
       "rsi": 69.3,
-      "vol_ratio": 1.45,
+      "vol_ratio": 1.44,
       "from_low_pct": 22.7,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "6161",
@@ -38,14 +38,14 @@
       "sector": "印刷電路",
       "industry": "電腦及週邊設備業",
       "price": 48.599998474121094,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 70,
       "trend_score": 0,
       "one_liner": "受益於 工業電子，位於供應鏈中游，特殊規格 PCB。",
       "rsi": 62.8,
-      "vol_ratio": 2.51,
+      "vol_ratio": 2.5,
       "from_low_pct": 28.2,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "3044",
@@ -60,7 +60,7 @@
       "rsi": 52.7,
       "vol_ratio": 0.79,
       "from_low_pct": 79.8,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     }
   ]
 }
