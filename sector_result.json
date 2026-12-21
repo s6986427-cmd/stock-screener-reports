@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:58:47.101719+08:00",
+  "generated_at": "2026-12-22T00:28:53.923870+08:00",
   "total_scanned": 79,
   "hits": [
     {
@@ -13,7 +13,7 @@
       "trend_score": 0,
       "one_liner": "受益於 AI 半導體通路、記憶體通路，位於供應鏈下游，台灣最大半導體通路商。",
       "rsi": 63.3,
-      "vol_ratio": 2.01,
+      "vol_ratio": 2.27,
       "from_low_pct": 46.7,
       "inst_signal": "—"
     },
@@ -28,8 +28,23 @@
       "trend_score": 0,
       "one_liner": "受益於 WiFi 7、寬頻升級，位於供應鏈中游，WiFi 路由器 ODM。",
       "rsi": 69.3,
-      "vol_ratio": 1.44,
+      "vol_ratio": 1.97,
       "from_low_pct": 22.7,
+      "inst_signal": "—"
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "sector": "利基型記憶體",
+      "industry": "半導體業",
+      "price": 318.0,
+      "grade": "observe",
+      "tech_score": 70,
+      "trend_score": 0,
+      "one_liner": "受益於 AI 伺服器記憶體、工業 SSD，位於供應鏈下游，記憶體模組品牌。",
+      "rsi": 62.5,
+      "vol_ratio": 1.87,
+      "from_low_pct": 72.1,
       "inst_signal": "—"
     },
     {
@@ -43,7 +58,7 @@
       "trend_score": 0,
       "one_liner": "受益於 工業電子，位於供應鏈中游，特殊規格 PCB。",
       "rsi": 62.8,
-      "vol_ratio": 2.5,
+      "vol_ratio": 1.35,
       "from_low_pct": 28.2,
       "inst_signal": "—"
     },
@@ -58,8 +73,8 @@
       "trend_score": 0,
       "one_liner": "受益於 電動車、工業自動化，位於供應鏈中游，汽車電子與工業 PCB 認證完整。",
       "rsi": 52.7,
-      "vol_ratio": 0.79,
-      "from_low_pct": 79.8,
+      "vol_ratio": 0.76,
+      "from_low_pct": 73.1,
       "inst_signal": "—"
     }
   ]
