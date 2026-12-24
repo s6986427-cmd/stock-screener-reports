@@ -1,53 +1,13 @@
 {
-  "generated_at": "2026-12-23T22:36:31.618289+08:00",
+  "generated_at": "2026-12-24T22:37:16.402559+08:00",
   "total_scanned": 2261,
   "hits": [
     {
-      "code": "6470",
-      "price": 48.7,
-      "rsi": 73.2,
-      "vol_ratio": 3.82,
-      "from_low_pct": 27.6,
-      "adx_at_cross": 17.2,
-      "reasons": [
-        "日/週/月三線多頭排列",
-        "MACD 近12日黃金交叉",
-        "DMI 翻多（ADX 17，趨勢剛形成）",
-        "KD 中低檔黃金交叉",
-        "RSI 73（健康區）",
-        "距 52 週低點 28%（初期）",
-        "量增 3.8x"
-      ],
-      "name": "宇智",
-      "market": "上櫃",
-      "industry": "通信網路業"
-    },
-    {
-      "code": "3227",
-      "price": 206.0,
-      "rsi": 61.5,
-      "vol_ratio": 2.69,
-      "from_low_pct": 21.9,
-      "adx_at_cross": 16.7,
-      "reasons": [
-        "日/週/月三線多頭排列",
-        "MACD 近12日黃金交叉",
-        "DMI 翻多（ADX 17，趨勢剛形成）",
-        "KD 中低檔黃金交叉",
-        "RSI 61（健康區）",
-        "距 52 週低點 22%（初期）",
-        "量增 2.7x"
-      ],
-      "name": "原相",
-      "market": "上櫃",
-      "industry": "半導體業"
-    },
-    {
       "code": "6486",
-      "price": 81.8,
-      "rsi": 61.1,
-      "vol_ratio": 1.89,
-      "from_low_pct": 12.8,
+      "price": 82.3,
+      "rsi": 61.5,
+      "vol_ratio": 1.93,
+      "from_low_pct": 12.5,
       "adx_at_cross": 11.4,
       "reasons": [
         "日/週/月三線多頭排列",
@@ -63,20 +23,40 @@
       "industry": "通信網路業"
     },
     {
+      "code": "3227",
+      "price": 204.0,
+      "rsi": 61.5,
+      "vol_ratio": 1.85,
+      "from_low_pct": 20.7,
+      "adx_at_cross": 16.7,
+      "reasons": [
+        "日/週/月三線多頭排列",
+        "MACD 近12日黃金交叉",
+        "DMI 翻多（ADX 17，趨勢剛形成）",
+        "KD 中低檔黃金交叉",
+        "RSI 61（健康區）",
+        "距 52 週低點 21%（初期）",
+        "量增 1.9x"
+      ],
+      "name": "原相",
+      "market": "上櫃",
+      "industry": "半導體業"
+    },
+    {
       "code": "7747",
-      "price": 137.0,
-      "rsi": 64.3,
-      "vol_ratio": 1.33,
-      "from_low_pct": 35.7,
+      "price": 132.5,
+      "rsi": 49.4,
+      "vol_ratio": 1.47,
+      "from_low_pct": 31.2,
       "adx_at_cross": 23.5,
       "reasons": [
         "日/週/月三線多頭排列",
         "MACD 近12日黃金交叉",
         "DMI 翻多（ADX 23，趨勢剛形成）",
         "KD 中低檔黃金交叉",
-        "RSI 64（健康區）",
-        "距 52 週低點 36%（初期）",
-        "量增 1.3x"
+        "RSI 49（健康區）",
+        "距 52 週低點 31%（初期）",
+        "量增 1.5x"
       ],
       "name": "昕奇雲端",
       "market": "上櫃",
