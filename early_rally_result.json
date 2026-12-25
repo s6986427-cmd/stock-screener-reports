@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T22:37:16.402559+08:00",
-  "total_scanned": 2261,
+  "generated_at": "2026-12-25T22:31:12.139207+08:00",
+  "total_scanned": 2260,
   "hits": [
     {
       "code": "6486",
       "price": 82.3,
       "rsi": 61.5,
-      "vol_ratio": 1.93,
+      "vol_ratio": 1.92,
       "from_low_pct": 12.5,
       "adx_at_cross": 11.4,
       "reasons": [
@@ -36,7 +36,7 @@
         "KD 中低檔黃金交叉",
         "RSI 61（健康區）",
         "距 52 週低點 21%（初期）",
-        "量增 1.9x"
+        "量增 1.8x"
       ],
       "name": "原相",
       "market": "上櫃",
@@ -46,7 +46,7 @@
       "code": "7747",
       "price": 132.5,
       "rsi": 49.4,
-      "vol_ratio": 1.47,
+      "vol_ratio": 1.44,
       "from_low_pct": 31.2,
       "adx_at_cross": 23.5,
       "reasons": [
@@ -56,7 +56,7 @@
         "KD 中低檔黃金交叉",
         "RSI 49（健康區）",
         "距 52 週低點 31%（初期）",
-        "量增 1.5x"
+        "量增 1.4x"
       ],
       "name": "昕奇雲端",
       "market": "上櫃",

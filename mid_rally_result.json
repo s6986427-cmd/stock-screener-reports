@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:37:17.210111+08:00",
-  "total_scanned": 2261,
+  "generated_at": "2026-12-25T22:31:13.499157+08:00",
+  "total_scanned": 2260,
   "hits": [
     {
       "code": "7547",
@@ -46,7 +46,7 @@
       "code": "8477",
       "price": 16.55,
       "rsi": 73.4,
-      "vol_ratio": 3.91,
+      "vol_ratio": 3.9,
       "from_low_pct": 49.8,
       "adx": 35.0,
       "reasons": [
@@ -66,7 +66,7 @@
       "code": "3023",
       "price": 309.5,
       "rsi": 62.6,
-      "vol_ratio": 2.77,
+      "vol_ratio": 2.75,
       "from_low_pct": 71.3,
       "adx": 23.8,
       "reasons": [
@@ -123,30 +123,10 @@
       "industry": "電機機械"
     },
     {
-      "code": "2321",
-      "price": 33.3,
-      "rsi": 58.9,
-      "vol_ratio": 2.24,
-      "from_low_pct": 47.5,
-      "adx": 23.3,
-      "reasons": [
-        "日/週/月三線多頭排列",
-        "MACD 仍在多方（DIF > 訊號線）",
-        "DMI 多方確立（ADX 23，趨勢已站穩）",
-        "KD 仍在多方（K > D）",
-        "RSI 59",
-        "距 52 週低點 47%（已起漲一段）",
-        "量能 2.2x（未明顯萎縮）"
-      ],
-      "name": "東訊",
-      "market": "上市",
-      "industry": "通信網路業"
-    },
-    {
       "code": "6231",
       "price": 281.0,
       "rsi": 77.3,
-      "vol_ratio": 2.18,
+      "vol_ratio": 2.17,
       "from_low_pct": 95.8,
       "adx": 33.6,
       "reasons": [
@@ -166,7 +146,7 @@
       "code": "2451",
       "price": 297.5,
       "rsi": 71.7,
-      "vol_ratio": 2.12,
+      "vol_ratio": 2.11,
       "from_low_pct": 82.3,
       "adx": 22.3,
       "reasons": [
@@ -181,6 +161,26 @@
       "name": "創見",
       "market": "上市",
       "industry": "半導體業"
+    },
+    {
+      "code": "2321",
+      "price": 33.3,
+      "rsi": 58.9,
+      "vol_ratio": 2.11,
+      "from_low_pct": 47.5,
+      "adx": 23.3,
+      "reasons": [
+        "日/週/月三線多頭排列",
+        "MACD 仍在多方（DIF > 訊號線）",
+        "DMI 多方確立（ADX 23，趨勢已站穩）",
+        "KD 仍在多方（K > D）",
+        "RSI 59",
+        "距 52 週低點 47%（已起漲一段）",
+        "量能 2.1x（未明顯萎縮）"
+      ],
+      "name": "東訊",
+      "market": "上市",
+      "industry": "通信網路業"
     },
     {
       "code": "4744",
@@ -226,7 +226,7 @@
       "code": "2535",
       "price": 92.6,
       "rsi": 66.7,
-      "vol_ratio": 1.72,
+      "vol_ratio": 1.71,
       "from_low_pct": 59.0,
       "adx": 20.4,
       "reasons": [
@@ -246,7 +246,7 @@
       "code": "3088",
       "price": 121.5,
       "rsi": 61.3,
-      "vol_ratio": 1.7,
+      "vol_ratio": 1.69,
       "from_low_pct": 63.5,
       "adx": 21.3,
       "reasons": [
@@ -266,7 +266,7 @@
       "code": "3036",
       "price": 214.5,
       "rsi": 74.6,
-      "vol_ratio": 1.69,
+      "vol_ratio": 1.68,
       "from_low_pct": 62.2,
       "adx": 27.7,
       "reasons": [
@@ -286,7 +286,7 @@
       "code": "6579",
       "price": 168.0,
       "rsi": 74.3,
-      "vol_ratio": 1.65,
+      "vol_ratio": 1.64,
       "from_low_pct": 65.3,
       "adx": 23.4,
       "reasons": [
@@ -306,7 +306,7 @@
       "code": "2006",
       "price": 88.9,
       "rsi": 66.0,
-      "vol_ratio": 1.23,
+      "vol_ratio": 1.22,
       "from_low_pct": 48.3,
       "adx": 21.4,
       "reasons": [
