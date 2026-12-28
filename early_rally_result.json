@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T22:11:10.323273+08:00",
-  "total_scanned": 2259,
+  "generated_at": "2026-12-29T01:29:21.546918+08:00",
+  "total_scanned": 2262,
   "hits": [
     {
       "code": "6486",
       "price": 82.3,
       "rsi": 61.5,
-      "vol_ratio": 1.92,
+      "vol_ratio": 1.35,
       "from_low_pct": 12.5,
       "adx_at_cross": 11.4,
       "reasons": [
@@ -16,7 +16,7 @@
         "KD 中低檔黃金交叉",
         "RSI 61（健康區）",
         "距 52 週低點 13%（初期）",
-        "量增 1.9x"
+        "量增 1.4x"
       ],
       "name": "互動",
       "market": "上櫃",
@@ -26,7 +26,7 @@
       "code": "3227",
       "price": 204.0,
       "rsi": 61.5,
-      "vol_ratio": 1.85,
+      "vol_ratio": 1.32,
       "from_low_pct": 20.7,
       "adx_at_cross": 16.7,
       "reasons": [
@@ -36,7 +36,7 @@
         "KD 中低檔黃金交叉",
         "RSI 61（健康區）",
         "距 52 週低點 21%（初期）",
-        "量增 1.8x"
+        "量增 1.3x"
       ],
       "name": "原相",
       "market": "上櫃",
@@ -46,7 +46,7 @@
       "code": "7747",
       "price": 132.5,
       "rsi": 49.4,
-      "vol_ratio": 1.44,
+      "vol_ratio": 1.32,
       "from_low_pct": 31.2,
       "adx_at_cross": 23.5,
       "reasons": [
@@ -56,7 +56,7 @@
         "KD 中低檔黃金交叉",
         "RSI 49（健康區）",
         "距 52 週低點 31%（初期）",
-        "量增 1.4x"
+        "量增 1.3x"
       ],
       "name": "昕奇雲端",
       "market": "上櫃",
