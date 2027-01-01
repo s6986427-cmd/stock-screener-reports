@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T23:04:38.176960+08:00",
+  "generated_at": "2027-01-01T23:33:18.941698+08:00",
   "total_scanned": 2260,
   "hits": [
     {
       "code": "1536",
       "price": 51.3,
       "rsi": 76.8,
-      "vol_ratio": 4.37,
+      "vol_ratio": 4.36,
       "from_low_pct": 72.7,
       "adx": 28.4,
       "reasons": [
@@ -46,7 +46,7 @@
       "code": "4953",
       "price": 135.5,
       "rsi": 71.6,
-      "vol_ratio": 3.65,
+      "vol_ratio": 3.64,
       "from_low_pct": 42.0,
       "adx": 22.5,
       "reasons": [
@@ -66,7 +66,7 @@
       "code": "6146",
       "price": 236.5,
       "rsi": 69.1,
-      "vol_ratio": 3.59,
+      "vol_ratio": 3.58,
       "from_low_pct": 66.4,
       "adx": 23.3,
       "reasons": [
@@ -86,7 +86,7 @@
       "code": "8905",
       "price": 38.9,
       "rsi": 65.9,
-      "vol_ratio": 3.09,
+      "vol_ratio": 3.08,
       "from_low_pct": 40.5,
       "adx": 21.4,
       "reasons": [
@@ -126,7 +126,7 @@
       "code": "2480",
       "price": 255.5,
       "rsi": 78.0,
-      "vol_ratio": 2.91,
+      "vol_ratio": 2.9,
       "from_low_pct": 95.6,
       "adx": 25.9,
       "reasons": [
@@ -166,7 +166,7 @@
       "code": "5474",
       "price": 171.0,
       "rsi": 73.6,
-      "vol_ratio": 2.57,
+      "vol_ratio": 2.55,
       "from_low_pct": 64.4,
       "adx": 22.1,
       "reasons": [
@@ -176,7 +176,7 @@
         "KD 仍在多方（K > D）",
         "RSI 74",
         "距 52 週低點 64%（已起漲一段）",
-        "量能 2.6x（未明顯萎縮）"
+        "量能 2.5x（未明顯萎縮）"
       ],
       "name": "聰泰",
       "market": "上櫃",
@@ -206,7 +206,7 @@
       "code": "3558",
       "price": 135.0,
       "rsi": 76.1,
-      "vol_ratio": 2.38,
+      "vol_ratio": 2.37,
       "from_low_pct": 63.4,
       "adx": 26.4,
       "reasons": [
@@ -226,7 +226,7 @@
       "code": "7805",
       "price": 513.0,
       "rsi": 73.2,
-      "vol_ratio": 2.18,
+      "vol_ratio": 2.13,
       "from_low_pct": 63.1,
       "adx": 33.9,
       "reasons": [
@@ -236,31 +236,11 @@
         "KD 仍在多方（K > D）",
         "RSI 73",
         "距 52 週低點 63%（已起漲一段）",
-        "量能 2.2x（未明顯萎縮）"
+        "量能 2.1x（未明顯萎縮）"
       ],
       "name": "威聯通",
       "market": "上櫃",
       "industry": "數位雲端"
-    },
-    {
-      "code": "5403",
-      "price": 118.0,
-      "rsi": 77.3,
-      "vol_ratio": 2.07,
-      "from_low_pct": 42.3,
-      "adx": 40.4,
-      "reasons": [
-        "日/週/月三線多頭排列",
-        "MACD 仍在多方（DIF > 訊號線）",
-        "DMI 多方確立（ADX 40，趨勢已站穩）",
-        "KD 仍在多方（K > D）",
-        "RSI 77",
-        "距 52 週低點 42%（已起漲一段）",
-        "量能 2.1x（未明顯萎縮）"
-      ],
-      "name": "中菲",
-      "market": "上櫃",
-      "industry": "資訊服務業"
     },
     {
       "code": "3664",
@@ -281,6 +261,26 @@
       "name": "安瑞-KY",
       "market": "上櫃",
       "industry": "通信網路業"
+    },
+    {
+      "code": "5403",
+      "price": 118.0,
+      "rsi": 77.3,
+      "vol_ratio": 2.05,
+      "from_low_pct": 42.3,
+      "adx": 40.4,
+      "reasons": [
+        "日/週/月三線多頭排列",
+        "MACD 仍在多方（DIF > 訊號線）",
+        "DMI 多方確立（ADX 40，趨勢已站穩）",
+        "KD 仍在多方（K > D）",
+        "RSI 77",
+        "距 52 週低點 42%（已起漲一段）",
+        "量能 2.1x（未明顯萎縮）"
+      ],
+      "name": "中菲",
+      "market": "上櫃",
+      "industry": "資訊服務業"
     },
     {
       "code": "3029",

@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-31T22:59:57.570898+08:00",
+  "generated_at": "2027-01-01T23:29:56.579059+08:00",
   "total_scanned": 79,
   "hits": [
-    {
-      "code": "3023",
-      "name": "信邦",
-      "sector": "印刷電路",
-      "industry": "電子零組件業",
-      "price": 307.5,
-      "grade": "watch",
-      "tech_score": 90,
-      "trend_score": 0,
-      "one_liner": "受益於 AI 顯示器、工業機構件，位於供應鏈中游，顯示器支架與精密機構件。",
-      "rsi": 54.7,
-      "vol_ratio": 1.91,
-      "from_low_pct": 70.2,
-      "inst_signal": "買超"
-    },
     {
       "code": "4938",
       "name": "和碩",
@@ -26,11 +11,26 @@
       "grade": "watch",
       "tech_score": 80,
       "trend_score": 0,
-      "one_liner": "EPS 年增，三大法人買超。",
+      "one_liner": "EPS 年增。",
       "rsi": 68.1,
       "vol_ratio": 1.9,
       "from_low_pct": 41.0,
-      "inst_signal": "買超"
+      "inst_signal": "—"
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "sector": "印刷電路",
+      "industry": "電子零組件業",
+      "price": 307.5,
+      "grade": "observe",
+      "tech_score": 90,
+      "trend_score": 0,
+      "one_liner": "受益於 AI 顯示器、工業機構件，位於供應鏈中游，顯示器支架與精密機構件。",
+      "rsi": 54.7,
+      "vol_ratio": 1.91,
+      "from_low_pct": 70.2,
+      "inst_signal": "—"
     },
     {
       "code": "3036",
@@ -38,14 +38,14 @@
       "sector": "利基型記憶體",
       "industry": "電子通路業",
       "price": 200.5,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 80,
       "trend_score": 0,
       "one_liner": "受益於 AI 半導體通路、記憶體通路，位於供應鏈下游，台灣最大半導體通路商。",
       "rsi": 65.3,
       "vol_ratio": 1.24,
       "from_low_pct": 50.5,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "5243",
@@ -53,14 +53,14 @@
       "sector": "利基型記憶體",
       "industry": "光電業",
       "price": 84.0,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 70,
       "trend_score": 0,
-      "one_liner": "三大法人買超。",
+      "one_liner": "—",
       "rsi": 61.8,
       "vol_ratio": 1.31,
       "from_low_pct": 29.6,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "6161",
@@ -68,14 +68,14 @@
       "sector": "印刷電路",
       "industry": "電腦及週邊設備業",
       "price": 49.0,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 65,
       "trend_score": 0,
       "one_liner": "受益於 工業電子，位於供應鏈中游，特殊規格 PCB。",
       "rsi": 50.0,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.38,
       "from_low_pct": 29.2,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "3703",
@@ -83,14 +83,14 @@
       "sector": "光電設備",
       "industry": "建材營造業",
       "price": 23.200000762939453,
-      "grade": "watch",
+      "grade": "observe",
       "tech_score": 65,
       "trend_score": 0,
-      "one_liner": "三大法人買超。",
+      "one_liner": "—",
       "rsi": 56.4,
       "vol_ratio": 0.84,
       "from_low_pct": 21.7,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "3019",
@@ -103,9 +103,9 @@
       "trend_score": 0,
       "one_liner": "受益於 AR/VR 光學、車用鏡頭，位於供應鏈中游，精密光學鏡頭製造。",
       "rsi": 60.8,
-      "vol_ratio": 1.0,
+      "vol_ratio": 0.99,
       "from_low_pct": 22.6,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "4736",
@@ -120,7 +120,7 @@
       "rsi": 67.3,
       "vol_ratio": 1.06,
       "from_low_pct": 22.4,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     },
     {
       "code": "6271",
@@ -133,9 +133,9 @@
       "trend_score": 0,
       "one_liner": "受益於 AI 感測、車用電子，位於供應鏈中游，影像感測器封裝具技術壁壘。",
       "rsi": 47.3,
-      "vol_ratio": 0.62,
+      "vol_ratio": 0.61,
       "from_low_pct": 73.7,
-      "inst_signal": "買超"
+      "inst_signal": "—"
     }
   ]
 }

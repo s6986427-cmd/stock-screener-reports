@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T23:04:36.793348+08:00",
+  "generated_at": "2027-01-01T23:33:17.546083+08:00",
   "total_scanned": 2260,
   "hits": [
     {
       "code": "4568",
       "price": 52.3,
       "rsi": 66.2,
-      "vol_ratio": 3.48,
+      "vol_ratio": 3.46,
       "from_low_pct": 38.2,
       "adx_at_cross": 12.2,
       "reasons": [
@@ -66,7 +66,7 @@
       "code": "6997",
       "price": 78.0,
       "rsi": 67.8,
-      "vol_ratio": 2.03,
+      "vol_ratio": 2.02,
       "from_low_pct": 27.9,
       "adx_at_cross": 19.7,
       "reasons": [
@@ -86,7 +86,7 @@
       "code": "6689",
       "price": 76.4,
       "rsi": 70.9,
-      "vol_ratio": 1.92,
+      "vol_ratio": 1.91,
       "from_low_pct": 37.9,
       "adx_at_cross": 13.8,
       "reasons": [
@@ -106,7 +106,7 @@
       "code": "5478",
       "price": 99.9,
       "rsi": 65.8,
-      "vol_ratio": 1.16,
+      "vol_ratio": 1.15,
       "from_low_pct": 10.1,
       "adx_at_cross": 9.8,
       "reasons": [
